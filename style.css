@@ -15,3 +15,22 @@ p{
   font-size:18px;
   color:#444;
 }
+table{
+      width:100%;
+      border-collapse:collapse;
+      background:white;
+}
+th{
+      background:#17ea6;
+      color:white;
+
+}
+td,th{
+      padding:12px;
+      text-align:left;
+
+}
+body{
+      max-width:900px;
+      margin:30px auto;
+}
